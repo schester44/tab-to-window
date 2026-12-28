@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font: 14px system-ui, sans-serif; padding: 8px 12px; min-width: 380px; }
+    fieldset { border: 1px solid #ccc; border-radius: 6px; margin-bottom: 12px; }
+    #shortcut { font-family: monospace; width: 200px; padding: 4px; text-align: center; }
+    #shortcut.recording { outline: 2px solid #0060df; }
+    .hint { color: #666; font-size: 12px; margin-top: 6px; }
+    #status { min-height: 1.2em; margin-top: 6px; }
+    .error { color: #d70022; }
+    .ok { color: #058b00; }
+    button { margin-left: 4px; }
+  </style>
+</head>
+<body>
+  <fieldset>
+    <legend>Keyboard shortcut</legend>
+    <input id="shortcut" type="text" readonly placeholder="Click, then press keys">
+    <button id="reset">Reset to default</button>
+    <div class="hint">
+      Click the box and press the key combination. It must include Ctrl/Cmd or Alt
+      (or MacCtrl on macOS) plus a letter, digit, F-key or navigation key.
+      Press Backspace to clear the shortcut, Esc to cancel.
+    </div>
+    <div id="status"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Behaviour</legend>
+    <label><input type="radio" name="mode" value="move"> Move the tab to a new window</label><br>
+    <label><input type="radio" name="mode" value="copy"> Open a copy in a new window (keep the original)</label>
+  </fieldset>
+
+  <script src="options.js"></script>
+</body>
+</html>

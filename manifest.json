@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Tab to New Window",
+  "version": "1.0.0",
+  "description": "Move the current tab into a new window with a configurable keyboard shortcut.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tab-to-window@steve.local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "commands": {
+    "open-in-new-window": {
+      "suggested_key": {
+        "default": "Alt+Shift+N"
+      },
+      "description": "Open the current tab in a new window"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  }
+}
